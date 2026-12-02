@@ -1,0 +1,60 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model Enquiry {
+  id                  String   @id @default(cuid())
+  kind                String   @default("contact")
+  fullName            String
+  phone               String
+  email               String?
+  location            String
+  service             String
+  propertyType        String?
+  solarCapacity       String?
+  chargerType         String?
+  installationAddress String?
+  companyName         String?
+  partnershipType     String?
+  message             String?
+  createdAt           DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([kind])
+}
+
+model SiteVisitBooking {
+  id                  String   @id @default(cuid())
+  fullName            String
+  phone               String
+  location            String
+  visitService        String
+  preferredDate       String
+  preferredTime       String
+  installationAddress String
+  message             String?
+  createdAt           DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model CareerApplication {
+  id         String   @id @default(cuid())
+  fullName   String
+  phone      String
+  email      String
+  city       String
+  position   String
+  experience String?
+  resumeLink String?
+  message    String?
+  createdAt  DateTime @default(now())
+
+  @@index([createdAt])
+}
