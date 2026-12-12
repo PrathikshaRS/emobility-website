@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/site/site-shell";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Terms & Conditions | eMobility System Lab",
   description:
     "Terms for using the eMobility System Lab website and submitting service enquiries.",
-};
+  path: "/terms",
+});
 
 export default function TermsPage() {
   return (

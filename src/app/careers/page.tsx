@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/site/site-shell";
 import { CareersSectionAndForm } from "@/components/site/site-forms";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Careers & Jobs in Gwalior | eMobility System Lab",
   description:
     "Explore career opportunities with eMobility System Lab in Gwalior. Apply for solar, EV charger, field service and business roles.",
-};
+  path: "/careers",
+});
 
 export default function CareersPage() {
   return (

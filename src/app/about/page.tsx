@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/site/site-shell";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "About Us | eMobility System Lab",
   description:
     "Learn about eMobility System Lab, a Gwalior-based solar energy and EV charging solutions company.",
-};
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

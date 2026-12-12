@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/site/site-shell";
 import { PartnershipForm } from "@/components/site/site-forms";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Partner With Us | eMobility System Lab",
   description:
     "Partner with eMobility System Lab in Gwalior for solar, EV charger installation, distribution, electrical contracting and business collaboration.",
-};
+  path: "/partners",
+});
 
 export default function PartnersPage() {
   return (

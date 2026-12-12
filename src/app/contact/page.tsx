@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/site/site-shell";
 import { ProjectEnquiryForm } from "@/components/site/site-forms";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Contact Us | eMobility System Lab",
   description:
     "Contact eMobility System Lab for solar installation, solar maintenance and AC EV charger installation enquiries in Gwalior.",
-};
+  path: "/contact",
+});
 
 export default async function ContactPage({
   searchParams,

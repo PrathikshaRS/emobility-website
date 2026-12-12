@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/site/site-shell";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Our Projects | eMobility System Lab",
   description:
     "Explore the eMobility System Lab project portfolio. Verified project photographs and case studies will be added as they become available.",
-};
+  path: "/projects",
+});
 
 export default function ProjectsPage() {
   return (
