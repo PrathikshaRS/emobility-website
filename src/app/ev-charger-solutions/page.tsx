@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/site/site-shell";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "EV Charger Solutions | eMobility System Lab",
+export const metadata: Metadata = buildPageMetadata({
+  title: "EV Charger Solutions in Gwalior | eMobility System Lab",
   description:
-    "AC EV charger installation enquiries for 3.3 kW, 7.4 kW, 11 kW and 22 kW home, apartment and commercial applications.",
-};
+    "AC EV charger installation enquiries for 3.3 kW, 7.4 kW, 11 kW and 22 kW home, apartment and commercial applications in Gwalior.",
+  path: "/ev-charger-solutions",
+});
 
 export default function EvChargerSolutionsPage() {
   return (

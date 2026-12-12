@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/site/site-shell";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Installation Services | eMobility System Lab",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Installation Services in Gwalior | eMobility System Lab",
   description:
     "Solar site inspection, system design, installation, electrical wiring, EV charger installation and maintenance support in Gwalior.",
-};
+  path: "/installation-services",
+});
 
 export default function InstallationServicesPage() {
   return (

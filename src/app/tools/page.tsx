@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/site/site-shell";
 import { SiteVisitForm } from "@/components/site/site-forms";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Book a Site Visit | eMobility System Lab",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Book a Site Visit in Gwalior | eMobility System Lab",
   description:
     "Request a solar or EV charger site visit from eMobility System Lab in Gwalior.",
-};
+  path: "/tools",
+});
 
 export default function ToolsPage() {
   return (

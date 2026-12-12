@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/site/site-shell";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Privacy Policy | eMobility System Lab",
   description:
     "How eMobility System Lab handles information submitted through this website.",
-};
+  path: "/privacy",
+});
 
 export default function PrivacyPage() {
   return (
